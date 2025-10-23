@@ -1,0 +1,19 @@
+//<script type="text/jsx">
+
+  const mostrarAlerta = () => {
+    Swal.fire({
+      title: 'Bootstrap 4 theme',
+      theme: 'bootstrap-4'
+      // theme: 'bootstrap-4-light' // light theme only
+      // theme: 'bootstrap-4-dark' // dark theme only
+    })
+  }
+
+  const Componente = () => {
+    return (
+      <Button onClick={mostrarAlerta} size="large" type="primary">El Botón</Button>
+
+    )  
+  }
+
+//</script>
